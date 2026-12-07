@@ -10,7 +10,10 @@ jobs:
           flutter-version: '3.22.0'
           channel: 'stable'
       - name: Create project files
-        run: flutter create . flutter create . --project-name relation --overwrite
+        run: |
+          flutter create /tmp/template --project-name relation
+          cp -r /tmp/template/android ./
+          cp -r /tmp/template/ios ./ || true
       - name: Get packages
         run: flutter pub get
       - name: Build APK
