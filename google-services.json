@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442532420040",
+    "project_id": "relation-31e3b",
+    "storage_bucket": "relation-31e3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442532420040:android:e67e21d550368e92bfc8fd",
+        "android_client_info": {
+          "package_name": "com.example.relation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsLWhumxggOPOpelGot4SruJnSg-vo51k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
