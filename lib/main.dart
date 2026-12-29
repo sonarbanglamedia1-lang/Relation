@@ -7,7 +7,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(
     options: const FirebaseOptions(
-      apiKey: 'AIzaSyAsLWhumxggOPOpelGot4SruJnSg-vo51k',
+      apiKey: 'AIzaSyAsLWhumxggOPOpelGot4SruJnSg-vo5lk',
       appId: '1:442532420040:android:e67e21d550368e92bfc8fd',
       messagingSenderId: '442532420040',
       projectId: 'relation-31e3b',
